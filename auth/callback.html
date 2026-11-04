@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<!--
+  Hatua — OAuth callback bridge page (only needed once Huawei Health sync is enabled).
+
+  Publish the contents of this site/ folder as a GitHub Pages site in the
+  repository Clemo97/hatua, so this file is served at:
+      https://clemo97.github.io/hatua/auth/callback
+  That exact URL must be registered as the callback URL in the Huawei console
+  and match redirect_uri byte-for-byte in the authorize/token calls
+  (no trailing slash, no query string). See OAuthClient.redirectURI.
+
+  How it works: Huawei redirects here with ?code=... (or #code=... / error=...).
+  This page immediately forwards the same params to the app's custom scheme
+  hatua://auth, which ASWebAuthenticationSession intercepts
+  (OAuthClient.callbackScheme is "hatua").
+-->
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hatua — Signing you in…</title>
+  <style>
+    body{font-family:-apple-system,system-ui,sans-serif;display:flex;align-items:center;justify-content:center;height:100vh;margin:0;background:#111418;color:#e8eaed}
+    div{text-align:center;line-height:1.6}
+  </style>
+</head>
+<body>
+<div>
+  <strong>Completing sign-in…</strong><br>
+  You can return to the Hatua app now.
+</div>
+<script>
+(function () {
+  var q = location.search || "";                       // "?code=...&state=..."
+  var h = (location.hash && location.hash.length > 1) ? location.hash : "";
+  var extra = (q ? q.slice(1) : "") + (q && h ? "&" : "") + (h ? h.slice(1) : "");
+  var target = "hatua://auth" + (extra ? "?" + extra : "");
+  setTimeout(function () { location.replace(target); }, 150);
+})();
+</script>
+</body>
+</html>

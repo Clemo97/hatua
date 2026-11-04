@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hatua — run analysis</title>
+  <meta name="description" content="Hatua turns your watch's run files into pace charts, splits, heart-rate zones and a route map. Everything stays on your device.">
+  <style>
+    :root { --bg:#ffffff; --fg:#14202b; --muted:#5b6b7a; --accent:#14806f; --card:#f3f6f8; --line:#dde4ea; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg:#0e161d; --fg:#e6edf3; --muted:#9aa9b6; --accent:#3cc0a8; --card:#16212b; --line:#243342; }
+    }
+    * { box-sizing: border-box; }
+    body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 -apple-system, system-ui, "Segoe UI", sans-serif; }
+    main { max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; }
+    h1 { font-size: 2.2rem; margin: 0 0 4px; }
+    h2 { font-size: 1.35rem; margin-top: 2.4rem; padding-top: 1.2rem; border-top: 1px solid var(--line); }
+    h3 { font-size: 1.05rem; margin-top: 1.6rem; }
+    p.lead { color: var(--muted); font-size: 1.1rem; margin-top: 0; }
+    a { color: var(--accent); }
+    .card { background: var(--card); border-radius: 12px; padding: 14px 18px; margin: 18px 0; }
+    ul { padding-left: 1.2rem; }
+    footer { margin-top: 3rem; color: var(--muted); font-size: .9rem; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Hatua</h1>
+  <p class="lead">Run analysis from the files your watch already exports.</p>
+
+  <p>Hatua opens <strong>.fit</strong>, <strong>.tcx</strong> and <strong>.gpx</strong> files and turns them into pace charts,
+  kilometre splits, heart-rate zones, cadence, elevation and a route map. Import a run from the Files app
+  (iCloud Drive, Google Drive and other storage apps appear there) and explore it.</p>
+
+  <ul>
+    <li>Pace and splits, with heart rate per kilometre</li>
+    <li>Time in heart-rate zones, with boundaries you can set</li>
+    <li>Cadence, elevation gain and an interactive route map</li>
+    <li>No account, no ads, no tracking. Your runs never leave your device.</li>
+  </ul>
+
+  <p>Hatua is an independent app. It is not affiliated with, sponsored by or endorsed by Huawei,
+  Garmin, Apple or any watch or fitness-platform maker.</p>
+
+  <h2 id="privacy">Privacy policy</h2>
+  <p><em>Last updated: 4 November 2026</em></p>
+
+  <div class="card"><strong>In short:</strong> Hatua does not collect your data. Your runs are processed and stored on your
+  device only. There are no accounts, servers, analytics or advertising.</div>
+
+  <h3>What Hatua handles</h3>
+  <p>When you import a run file, Hatua reads it to show your activity: timestamps, GPS route, pace, heart rate,
+  cadence, elevation and calories. The app reads only the files you choose in the Files picker. It does not
+  access your photos, contacts, location, or Apple Health data.</p>
+
+  <h3>Where it is stored</h3>
+  <p>Imported runs are kept in the app's private storage on your device. They are not uploaded to the developer
+  or to any third party. If you use iCloud or computer backups, your device may include the app's data in those backups,
+  as set in your device settings.</p>
+
+  <h3>Deleting your data</h3>
+  <p>Swipe a run to the left to delete it, use <em>Settings → Delete all runs</em>, or delete the app. Any of these removes the data from the device.</p>
+
+  <h3>Optional Huawei Health sync (not available in the current version)</h3>
+  <p>A future version may let you connect your Huawei account to fetch your own workouts. If you choose to connect:</p>
+  <ul>
+    <li>You sign in on Huawei's own page and choose what to share. Hatua asks only for read access to your activity
+        records, location, distance, calories, altitude and steps.</li>
+    <li>Your workouts go directly from Huawei to your device. They are stored on the device only, and the access tokens
+        are kept in the iOS Keychain.</li>
+    <li>Hatua never sends this data to the developer or any third party.</li>
+    <li>You can revoke access at any time, in the Huawei Health app (Me → Third-party services) or your Huawei account settings,
+        and by signing out in Hatua.</li>
+  </ul>
+  <p>Huawei's own privacy policy governs Huawei's services.</p>
+
+  <h3>Children</h3>
+  <p>Hatua is not directed at children under 13 and does not knowingly collect any data about anyone.</p>
+
+  <h3>Changes</h3>
+  <p>If this policy changes, the new version will appear on this page with a new date.</p>
+
+  <h3>Contact</h3>
+  <p>Questions about privacy, or support with the app: <a href="mailto:lumumbaclement@gmail.com">lumumbaclement@gmail.com</a></p>
+
+  <h2 id="terms">Terms of use</h2>
+  <p><em>Last updated: 4 November 2026</em></p>
+  <ul>
+    <li><strong>Personal use.</strong> Hatua is provided for your personal, non-commercial use to review your own activity data.</li>
+    <li><strong>Not medical advice.</strong> Heart-rate zones, effort, cadence and other figures are estimates drawn from your files.
+        They are not medical advice and do not replace a doctor or coach. Check with a professional before changing your training.</li>
+    <li><strong>No warranty.</strong> The app is provided "as is", without warranties of any kind. Numbers can be wrong when a file is
+        incomplete or when a watch records poor GPS or heart-rate data.</li>
+    <li><strong>Liability.</strong> To the extent the law allows, the developer is not liable for loss or damage arising from the use of the app.</li>
+    <li><strong>Your files.</strong> You are responsible for the files you import and for having the right to use them.</li>
+    <li><strong>Changes.</strong> These terms may be updated. Continued use after an update means you accept the new terms.</li>
+  </ul>
+
+  <footer>© 2026 Hatua. All trademarks belong to their respective owners.</footer>
+</main>
+</body>
+</html>
